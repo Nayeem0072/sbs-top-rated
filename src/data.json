@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:57:30.093Z",
+  "generatedAt": "2026-12-01T05:15:16.705Z",
   "movies": [
     {
       "rank": 1,
@@ -327,7 +327,7 @@
         "Nasser Adra"
       ],
       "directors": [
-        "Basel Adra",
+        "Rachel Szor",
         "Hamdan Ballal"
       ],
       "creators": [],
@@ -1594,32 +1594,6 @@
     },
     {
       "rank": 62,
-      "title": "Nosferatu",
-      "year": "1922",
-      "imdbRating": 7.8,
-      "imdbVotes": 125339,
-      "genres": [
-        "Horror",
-        "Fantasy"
-      ],
-      "cast": [
-        "Max Schreck",
-        "Gustav von Wangenheim",
-        "Greta Schröder",
-        "Georg H. Schnell"
-      ],
-      "directors": [
-        "F. W. Murnau"
-      ],
-      "creators": [],
-      "imdbID": "tt0013442",
-      "tmdbId": 653,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/zv7J85D8CC9qYagAEhPM63CIG6j.jpg",
-      "imdbUrl": "https://www.imdb.com/title/tt0013442/",
-      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Nosferatu"
-    },
-    {
-      "rank": 63,
       "title": "Hunt for the Wilderpeople",
       "year": "2016",
       "imdbRating": 7.8,
@@ -1644,6 +1618,32 @@
       "posterUrl": "https://image.tmdb.org/t/p/w185/hkmz9rxgcweizXNElozGeKwmAJE.jpg",
       "imdbUrl": "https://www.imdb.com/title/tt4698684/",
       "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Hunt%20for%20the%20Wilderpeople"
+    },
+    {
+      "rank": 63,
+      "title": "Nosferatu",
+      "year": "1922",
+      "imdbRating": 7.8,
+      "imdbVotes": 125339,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "cast": [
+        "Max Schreck",
+        "Gustav von Wangenheim",
+        "Greta Schröder",
+        "Georg H. Schnell"
+      ],
+      "directors": [
+        "F. W. Murnau"
+      ],
+      "creators": [],
+      "imdbID": "tt0013442",
+      "tmdbId": 653,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/zv7J85D8CC9qYagAEhPM63CIG6j.jpg",
+      "imdbUrl": "https://www.imdb.com/title/tt0013442/",
+      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Nosferatu"
     },
     {
       "rank": 64,
@@ -2266,8 +2266,8 @@
         "Flora Robson"
       ],
       "directors": [
-        "Emeric Pressburger",
-        "Michael Powell"
+        "Michael Powell",
+        "Emeric Pressburger"
       ],
       "creators": [],
       "imdbID": "tt0039192",
@@ -2472,8 +2472,8 @@
         "Scott Hogsett"
       ],
       "directors": [
-        "Henry Alex Rubin",
-        "Dana Adam Shapiro"
+        "Dana Adam Shapiro",
+        "Henry Alex Rubin"
       ],
       "creators": [],
       "imdbID": "tt0436613",
@@ -4816,7 +4816,10 @@
         "Mystery"
       ],
       "cast": [
-        "Minh-Khai Phan-Thi"
+        "Sascha Alexander Geršak",
+        "Petra Schmidt-Schaller",
+        "Sabrina Amali",
+        "Bernhard Conrad"
       ],
       "directors": [],
       "creators": [],
@@ -4892,7 +4895,9 @@
         "Drama"
       ],
       "cast": [
-        "Ethan Hawke"
+        "Ethan Hawke",
+        "Betty Gilpin",
+        "Tommy Lee Jones"
       ],
       "directors": [],
       "creators": [
