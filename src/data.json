@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:55:59.639Z",
+  "generatedAt": "2026-12-04T22:13:24.738Z",
   "movies": [
     {
       "rank": 1,
@@ -329,7 +329,7 @@
       ],
       "directors": [
         "Rachel Szor",
-        "Hamdan Ballal"
+        "Yuval Abraham"
       ],
       "creators": [],
       "imdbID": "tt30953759",
@@ -340,32 +340,6 @@
     },
     {
       "rank": 14,
-      "title": "Close-Up",
-      "year": "1990",
-      "imdbRating": 8.2,
-      "imdbVotes": 27757,
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "cast": [
-        "Hossain Sabzian",
-        "Abolfazl Ahankhah",
-        "Mehrdad Ahankhah",
-        "Nayer Mohseni Zonoozi"
-      ],
-      "directors": [
-        "Abbas Kiarostami"
-      ],
-      "creators": [],
-      "imdbID": "tt0100234",
-      "tmdbId": 30017,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/m9HG2N9ZKCmNN9qOHJTNyy18wn3.jpg",
-      "imdbUrl": "https://www.imdb.com/title/tt0100234/",
-      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Close-Up"
-    },
-    {
-      "rank": 15,
       "title": "Kill Bill: Vol. 1",
       "year": "2003",
       "imdbRating": 8.2,
@@ -389,6 +363,32 @@
       "posterUrl": "https://image.tmdb.org/t/p/w185/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
       "imdbUrl": "https://www.imdb.com/title/tt0266697/",
       "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Kill%20Bill%3A%20Vol.%201"
+    },
+    {
+      "rank": 15,
+      "title": "Close-Up",
+      "year": "1990",
+      "imdbRating": 8.2,
+      "imdbVotes": 27757,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "cast": [
+        "Hossain Sabzian",
+        "Abolfazl Ahankhah",
+        "Mehrdad Ahankhah",
+        "Nayer Mohseni Zonoozi"
+      ],
+      "directors": [
+        "Abbas Kiarostami"
+      ],
+      "creators": [],
+      "imdbID": "tt0100234",
+      "tmdbId": 30017,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/m9HG2N9ZKCmNN9qOHJTNyy18wn3.jpg",
+      "imdbUrl": "https://www.imdb.com/title/tt0100234/",
+      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Close-Up"
     },
     {
       "rank": 16,
@@ -2432,32 +2432,6 @@
     },
     {
       "rank": 94,
-      "title": "Io Capitano",
-      "year": "2023",
-      "imdbRating": 7.6,
-      "imdbVotes": 18550,
-      "genres": [
-        "Adventure",
-        "Drama"
-      ],
-      "cast": [
-        "Seydou Sarr",
-        "Moustapha Fall",
-        "Issaka Sawadogo",
-        "Hichem Yacoubi"
-      ],
-      "directors": [
-        "Matteo Garrone"
-      ],
-      "creators": [],
-      "imdbID": "tt14225838",
-      "tmdbId": 937746,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/kGlZFwUQI5gAUdySNFfqGIkAF9n.jpg",
-      "imdbUrl": "https://www.imdb.com/title/tt14225838/",
-      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Io%20Capitano"
-    },
-    {
-      "rank": 95,
       "title": "Dead to Rights",
       "year": "2025",
       "imdbRating": 7.6,
@@ -2482,6 +2456,32 @@
       "posterUrl": "https://image.tmdb.org/t/p/w185/rx9xTly73NssFHPg9gKrX9tJdDI.jpg",
       "imdbUrl": "https://www.imdb.com/title/tt36598036/",
       "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Dead%20to%20Rights"
+    },
+    {
+      "rank": 95,
+      "title": "Io Capitano",
+      "year": "2023",
+      "imdbRating": 7.6,
+      "imdbVotes": 18550,
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "cast": [
+        "Seydou Sarr",
+        "Moustapha Fall",
+        "Issaka Sawadogo",
+        "Hichem Yacoubi"
+      ],
+      "directors": [
+        "Matteo Garrone"
+      ],
+      "creators": [],
+      "imdbID": "tt14225838",
+      "tmdbId": 937746,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/kGlZFwUQI5gAUdySNFfqGIkAF9n.jpg",
+      "imdbUrl": "https://www.imdb.com/title/tt14225838/",
+      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Io%20Capitano"
     },
     {
       "rank": 96,
@@ -2604,8 +2604,8 @@
         "Cori Gonzalez-Macuer"
       ],
       "directors": [
-        "Jemaine Clement",
-        "Taika Waititi"
+        "Taika Waititi",
+        "Jemaine Clement"
       ],
       "creators": [],
       "imdbID": "tt3416742",
@@ -2702,8 +2702,8 @@
       ],
       "cast": [
         "Richard Belzer",
-        "Giancarlo Esposito",
         "Peter Gerety",
+        "Giancarlo Esposito",
         "Clark Johnson"
       ],
       "directors": [],
