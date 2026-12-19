@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:20:27.628Z",
+  "generatedAt": "2026-12-19T18:56:29.932Z",
   "movies": [
     {
       "rank": 1,
@@ -330,8 +330,8 @@
         "Nasser Adra"
       ],
       "directors": [
-        "Rachel Szor",
-        "Yuval Abraham"
+        "Basel Adra",
+        "Hamdan Ballal"
       ],
       "creators": [],
       "imdbID": "tt30953759",
@@ -4686,30 +4686,6 @@
     },
     {
       "rank": 82,
-      "title": "Marnow Murders",
-      "year": "2021",
-      "imdbRating": 7.3,
-      "imdbVotes": 1333,
-      "genres": [
-        "Crime",
-        "Mystery"
-      ],
-      "cast": [
-        "Sascha Alexander Geršak",
-        "Petra Schmidt-Schaller",
-        "Sabrina Amali",
-        "Bernhard Conrad"
-      ],
-      "directors": [],
-      "creators": [],
-      "imdbID": "tt10598848",
-      "tmdbId": 120223,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/vKemaHnEga7EEeJT69kZs8ySZaN.jpg",
-      "imdbUrl": "https://www.imdb.com/title/tt10598848/",
-      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Marnow%20Murders"
-    },
-    {
-      "rank": 83,
       "title": "Kabul",
       "year": "2025",
       "imdbRating": 7.3,
@@ -4734,6 +4710,30 @@
       "posterUrl": "https://image.tmdb.org/t/p/w185/1zWFtTus8nUXNcAAgCxaZhAe1oq.jpg",
       "imdbUrl": "https://www.imdb.com/title/tt32056314/",
       "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Kabul"
+    },
+    {
+      "rank": 83,
+      "title": "Marnow Murders",
+      "year": "2021",
+      "imdbRating": 7.3,
+      "imdbVotes": 1333,
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "cast": [
+        "Sascha Alexander Geršak",
+        "Petra Schmidt-Schaller",
+        "Sabrina Amali",
+        "Bernhard Conrad"
+      ],
+      "directors": [],
+      "creators": [],
+      "imdbID": "tt10598848",
+      "tmdbId": 120223,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/vKemaHnEga7EEeJT69kZs8ySZaN.jpg",
+      "imdbUrl": "https://www.imdb.com/title/tt10598848/",
+      "sbsSearchUrl": "https://www.sbs.com.au/ondemand/search?query=Marnow%20Murders"
     },
     {
       "rank": 84,
